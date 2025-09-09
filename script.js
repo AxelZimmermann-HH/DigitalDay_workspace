@@ -194,5 +194,5 @@ window.addEventListener('scroll', function () {
 
 
 function redirectToCash() {
-    window.location.href = 'https://www.cash-online.de';
+    window.location.href = 'https://staging.cash-online.de';
 }
